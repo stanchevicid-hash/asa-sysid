@@ -63,7 +63,9 @@ public abstract class AsaSysIdOpMode extends LinearOpMode {
             telemetry.addLine("After START: left stick move, dpad test, A run, B abort");
             telemetry.addLine("X analyze, RB verify, Y clear");
             telemetry.addLine("Keep hands clear. Soft limits stop each test.");
-            if (!AsaWeb.url().isEmpty()) telemetry.addLine("Web: " + AsaWeb.url());
+            if (edge(3, gamepad1.b)) AsaWeb.setCompetition(!AsaWeb.competition());   // B: the same switch as in ASA Black Box
+            if (AsaWeb.competition()) telemetry.addLine("Competition mode (B): ON - no Wi-Fi page (FTC rule R704), results stay on the hub");
+            else if (!AsaWeb.url().isEmpty()) telemetry.addLine("Web: " + AsaWeb.url() + "   (B = competition mode)");
             telemetry.update();
             idle();
         }

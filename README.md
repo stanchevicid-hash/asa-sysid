@@ -91,7 +91,9 @@ it was saved (`/sdcard/FIRST/asa/sysid/`).
 
 ## Where to see the results
 
-Connect a phone or laptop to the robot Wi-Fi and open `http://192.168.43.1:8099/`. Each result says in plain words
+Press **B** in INIT to switch competition mode off (it is on by default: FTC rule R704 D forbids sending data over
+the robot Wi-Fi at events, so the page does not run then). Connect a phone or laptop to the robot Wi-Fi and open
+`http://192.168.43.1:8099/`. The constants are used by `Feedforward.load` either way. Each result says in plain words
 whether to use the constants, what each number means, and what to fix when it is not good. The verification (RB)
 says how much more precise the mechanism is with feedforward. English by default, Romanian and Russian one click away.
 With only SysId installed the page is "ASA SysId"; with Black Box too, both are on the same page.
